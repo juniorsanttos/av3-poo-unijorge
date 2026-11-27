@@ -1,0 +1,13 @@
+# CHAVE DO FIREBASE: nunca enviar para o GitHub
+config/*.json
+serviceAccountKey.json
+
+# Build e IDEs
+target/
+out/
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/

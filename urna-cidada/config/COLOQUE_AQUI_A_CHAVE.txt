@@ -1,0 +1,6 @@
+Coloque neste diretório o arquivo da chave do Firebase com o nome exato:
+
+    serviceAccountKey.json
+
+(Como gerar a chave: veja o README.md, seção "Configurar o Firebase".)
+Este arquivo .json é secreto e já está no .gitignore. Não envie para o GitHub nem por WhatsApp em grupo.
